@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <header>
+    <h1>Quick Notes</h1>
+    <div id="status">Ready</div>
+  </header>
+
+  <!-- SCREEN 1 -->
+  <div id="editor-view" class="view">
+
+    <div id="editor-section">
+      <input id="note-title" placeholder="Title..." />
+      <textarea id="note" placeholder="Start writing your thoughts..."></textarea>
+      <div id="counter">0 characters</div>
+    </div>
+
+    <div id="preview-section">
+      <div class="preview-header">
+        <span>Recent Notes</span>
+        <button id="view-saved">View All</button>
+      </div>
+      <div id="mini-notes"></div>
+    </div>
+
+    <footer>
+      <button id="new-note">New</button>
+    </footer>
+
+  </div>
+
+  <!-- SCREEN 2: -->
+  <div id="saved-view" class="view hidden">
+    <input type="text" id="search" placeholder="Search notes...">
+    <div id="saved-notes-list"></div>
+    <button id="back-from-saved" class="bottom-btn">Back</button>
+  </div>
+
+  <!-- SCREEN 3:-->
+  <div id="view-screen" class="view hidden">
+    <h3 id="view-title"></h3>
+
+    <div id="view-box">
+      <p id="view-content"></p>
+    </div>
+
+    <button id="edit-note" class="bottom-btn">Edit</button>
+    <button id="back-from-view" class="bottom-btn">Back</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
